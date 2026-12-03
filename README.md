@@ -1,32 +1,22 @@
-# React + TypeScript + Vite
+# Panel de Medicamentos y Solicitudes (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interfaz web desarrollada con **React**, **PrimeReact** para consultar medicamentos, registrar solicitudes NO POS
 
-Currently, two official plugins are available:
+**Requisito de despliegue:** Primero deben estar desplegadas y en ejecución la **API de Login** (`http://localhost:8080`) y la **API de Solicitudes** (`http://localhost:8081`) antes de iniciar este frontend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Requisitos previos
 
-## React Compiler
+- **API de Login desplegada** en `http://localhost:8080`
+- **API de Solicitudes desplegada** en `http://localhost:8081`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Configuración
 
-## Expanding the Oxlint configuration
+1. Verifica que la API de Solicitudes esté disponible en `http://localhost:8081/solicitud` (configurada en `API_URL` dentro de `Solicitud.tsx`).
+2. Revisa que la API de Login esté activa en `http://localhost:8080` para el inicio de sesión y datos de usuario.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Instalación y ejecución
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+npm install
+npm run dev
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+http://localhost:5173/
